@@ -1,0 +1,53 @@
+{
+ "site_vendas": {
+  "nome": "Site de Vendas",
+  "periodo": "pagamento único, sem mensalidade",
+  "valor": "R$ 799",
+  "parcelas": "10x de R$ 79,90 sem juros",
+  "pix": "Pix à vista: 5% a menos",
+  "resumo": "Site com botão direto para o WhatsApp, 1 ano de hospedagem e domínio .com.br inclusos.",
+  "num": "799.00"
+ },
+ "cadastro_google": {
+  "nome": "Cadastro da empresa no Google",
+  "periodo": "pagamento único",
+  "valor": "R$ 499",
+  "parcelas": "10x de R$ 49,90 sem juros",
+  "pix": "",
+  "resumo": "Sua empresa configurada no Google e no Maps.",
+  "num": "499.00"
+ },
+ "automacao": {
+  "nome": "Atendimento automático com IA",
+  "periodo": "a partir de, pagamento único",
+  "valor": "R$ 3.797",
+  "parcelas": "10x de R$ 379,70 sem juros",
+  "pix": "",
+  "resumo": "Atendimento no WhatsApp com inteligência artificial, sem mensalidade."
+ },
+ "redes_essencial": {
+  "nome": "Redes sociais Essencial",
+  "periodo": "por mês",
+  "valor": "R$ 399",
+  "parcelas": "Você mesmo publica",
+  "pix": "",
+  "resumo": "8 vídeos curtos, 24 carrosséis e texto de cada post, tudo pronto."
+ },
+ "redes_profissional": {
+  "nome": "Redes sociais Profissional",
+  "periodo": "por mês",
+  "valor": "R$ 499",
+  "parcelas": "Nós publicamos por você",
+  "pix": "",
+  "resumo": "O mesmo conteúdo, com calendário e publicação feitos por nós."
+ },
+ "trafego_gestao": {
+  "nome": "Gestão de tráfego pago",
+  "periodo": "por mês",
+  "valor": "R$ 997",
+  "num": "997",
+  "parcelas": "Mais a verba dos anúncios (R$ 30 a R$ 50 por dia)",
+  "pix": "",
+  "resumo": "Anúncios no Google e no Instagram cuidados por nós. Sem contrato."
+ }
+}
